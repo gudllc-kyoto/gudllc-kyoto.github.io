@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>商品紹介｜GUD合同会社（京都）— すべて義烏の源頭工場から</title>
+<meta name="description" content="GUD合同会社が販売するスクイーズ（クリスピー捏捏・スローバウンス捏捏）は、すべて中国・浙江省義烏の源頭工場から直接調達しています。全数検品のうえ、30日以内に日本向け発送します。">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+JP:wght@400;500;700;900&family=Noto+Sans+JP:wght@300;400;500;700&display=swap">
+<style>
+  :root{
+    --ink:#1b1c19; --ink-soft:#4c4a44; --paper:#faf9f5; --paper-2:#f1eee6;
+    --line:rgba(27,28,25,.13); --shu:#a8452f; --moss:#3c473c;
+    --serif:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif;
+    --sans:"Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-weight:400;line-height:2;letter-spacing:.02em;-webkit-font-smoothing:antialiased;}
+  img{display:block;width:100%;height:auto;}
+
+  .nav{position:sticky;top:0;z-index:60;background:rgba(250,249,245,.93);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);}
+  .nav-inner{max-width:1140px;margin:0 auto;padding:15px 24px;display:flex;align-items:center;justify-content:space-between;gap:24px;}
+  .brand{font-family:var(--serif);font-weight:700;font-size:17px;letter-spacing:.16em;}
+  .brand small{display:block;font-family:var(--sans);font-weight:400;font-size:9px;letter-spacing:.3em;color:var(--ink-soft);margin-top:2px;}
+  .brand a{color:inherit;text-decoration:none;}
+  .nav-links{display:flex;gap:26px;font-size:12px;letter-spacing:.12em;color:var(--ink-soft);}
+  .nav-links a{color:inherit;text-decoration:none;transition:color .2s;}
+  .nav-links a:hover,.nav-links a.on{color:var(--shu);}
+  @media(max-width:800px){ .nav-links{display:none;} }
+
+  .wrap{max-width:1140px;margin:0 auto;padding:0 24px;}
+  .eyebrow{font-size:10px;letter-spacing:.34em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:20px;}
+  h2{font-family:var(--serif);font-weight:700;font-size:clamp(23px,3.1vw,34px);line-height:1.6;letter-spacing:.06em;}
+  h3{font-family:var(--serif);font-weight:700;letter-spacing:.06em;}
+  .lead{font-size:14px;color:var(--ink-soft);font-weight:300;max-width:66ch;margin-top:20px;line-height:2.1;}
+  .hair{height:1px;background:var(--line);margin:70px 0;}
+
+  .hero{padding:66px 0 0;}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;}
+  .hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(25px,3.4vw,38px);line-height:1.75;letter-spacing:.07em;}
+  .hero h1 em{font-style:normal;border-bottom:1px solid var(--shu);padding-bottom:2px;}
+  .hero .sub{margin-top:24px;font-size:13.5px;color:var(--ink-soft);font-weight:300;line-height:2.1;max-width:36em;}
+  .hero figure img{border-radius:1px;box-shadow:0 30px 70px -42px rgba(27,28,25,.5);}
+  .hero figcaption{font-size:10.5px;color:var(--ink-soft);margin-top:10px;letter-spacing:.08em;}
+  @media(max-width:880px){ .hero-grid{grid-template-columns:1fr;gap:30px;} .hero{padding:42px 0 0;} }
+
+  .statement{margin-top:54px;padding:40px 38px;background:var(--paper-2);border-left:3px solid var(--shu);}
+  .statement p{font-size:clamp(15px,1.9vw,19px);font-family:var(--serif);line-height:2;letter-spacing:.04em;}
+  .statement small{display:block;margin-top:16px;font-size:12px;color:var(--ink-soft);font-weight:300;letter-spacing:.02em;}
+
+  .points{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:46px;}
+  .point{background:var(--paper);padding:30px 26px 34px;}
+  .point .n{font-family:var(--serif);font-size:11px;letter-spacing:.26em;color:var(--shu);}
+  .point h3{font-size:16px;margin:12px 0 10px;}
+  .point p{font-size:12.5px;color:var(--ink-soft);font-weight:300;line-height:2;}
+  @media(max-width:820px){ .points{grid-template-columns:1fr;} }
+
+  .cat-head{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap;margin-bottom:8px;}
+  .tag{font-size:10px;letter-spacing:.2em;color:var(--shu);border:1px solid rgba(168,69,47,.4);padding:2px 9px;}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:38px;}
+  .card{background:#fff;border:1px solid var(--line);}
+  .card .ph{aspect-ratio:1/1;overflow:hidden;background:#eee;}
+  .card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
+  .card:hover .ph img{transform:scale(1.04);}
+  .card .tx{padding:14px 16px 16px;}
+  .card .nm{font-family:var(--serif);font-size:13.5px;font-weight:700;letter-spacing:.04em;line-height:1.7;}
+  .card .sp{font-size:11px;color:var(--ink-soft);font-weight:300;margin-top:6px;line-height:1.9;}
+  @media(max-width:900px){ .grid{grid-template-columns:repeat(2,1fr);gap:16px;} }
+  @media(max-width:520px){ .grid{grid-template-columns:1fr;} }
+
+  .specs{width:100%;border-collapse:collapse;margin-top:38px;font-size:13px;}
+  .specs th,.specs td{text-align:left;padding:14px 16px;border-bottom:1px solid var(--line);vertical-align:top;}
+  .specs th{width:170px;font-weight:500;font-size:12px;letter-spacing:.1em;color:var(--ink-soft);background:var(--paper-2);}
+  .specs td{font-weight:300;}
+  @media(max-width:700px){ .specs th{width:104px;padding:12px 10px;font-size:11.5px;} .specs td{padding:12px 10px;font-size:12.5px;} }
+
+  .factory{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:40px;}
+  .factory figure img{aspect-ratio:4/3;object-fit:cover;}
+  .factory figcaption{font-size:10.5px;color:var(--ink-soft);margin-top:9px;letter-spacing:.06em;}
+  @media(max-width:760px){ .factory{grid-template-columns:1fr;} }
+
+  .note{margin-top:26px;font-size:11.5px;color:var(--ink-soft);font-weight:300;line-height:2;}
+
+  .contact{margin:88px 0 0;background:var(--moss);color:#f4f1e8;padding:72px 0;}
+  .contact h2{color:#faf8f1;}
+  .contact p{color:rgba(244,241,232,.8);font-size:13.5px;font-weight:300;max-width:60ch;margin-top:18px;line-height:2.1;}
+  .contact .mail{display:inline-block;margin-top:30px;font-family:var(--serif);font-size:clamp(17px,2.4vw,24px);letter-spacing:.08em;color:#faf8f1;text-decoration:none;border-bottom:1px solid rgba(250,248,241,.45);padding-bottom:6px;transition:border-color .2s;}
+  .contact .mail:hover{border-color:#faf8f1;}
+
+  footer{padding:34px 0 52px;font-size:11px;color:var(--ink-soft);letter-spacing:.1em;}
+  .foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <div class="brand"><a href="index.html">GUD合同会社<small>GUD LLC · KYOTO, JAPAN</small></a></div>
+    <nav class="nav-links">
+      <a href="products.html" class="on">商品</a>
+      <a href="index.html#base">京都</a>
+      <a href="index.html#business">事業内容</a>
+      <a href="index.html#reason">選ばれる理由</a>
+      <a href="index.html#company">会社概要</a>
+      <a href="#contact">お問い合わせ</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ===== ヒーロー ===== -->
+<section class="hero wrap">
+  <div class="hero-grid">
+    <div>
+      <div class="eyebrow">Products</div>
+      <h1>すべての商品は、<br><em>義烏の源頭工場</em>から。</h1>
+      <p class="sub">当社が販売する製品は、中国・浙江省義烏（イーウー）の源頭工場で生産されたものです。中間業者を挟まず、工場と直接取引し、検品したうえで日本へお届けします。</p>
+    </div>
+    <figure>
+      <img src="f03.jpg" alt="捏捏（スクイーズ）の生産ライン">
+      <figcaption>義烏の協力工場・生産ライン</figcaption>
+    </figure>
+  </div>
+
+  <div class="statement">
+    <p>「当社が販売するすべての製品は、中国・義烏の源頭工場から直接調達しています。」</p>
+    <small>問屋・二次卸を挟まないため、価格・納期・仕様の変更を、工場と直接すり合わせることができます。小ロットから量産まで、同じ窓口でご相談いただけます。</small>
+  </div>
+
+  <div class="points">
+    <div class="point">
+      <div class="n">01</div>
+      <h3>源頭工場と直結</h3>
+      <p>義烏の協力工場と直接取引。型・素材・配色の相談を、工場の技術者と直接行います。</p>
+    </div>
+    <div class="point">
+      <div class="n">02</div>
+      <h3>出荷前の全数検品</h3>
+      <p>寸法・硬度・塗装・接着を当社基準で全数確認。記録を残して報告します。</p>
+    </div>
+    <div class="point">
+      <div class="n">03</div>
+      <h3>30日以内に発送</h3>
+      <p>ご発注から30日以内に日本向け発送。在庫型番はさらに短縮できます。</p>
+    </div>
+  </div>
+  <div class="hair"></div>
+</section>
+
+<!-- ===== クリスピー ===== -->
+<section class="wrap" id="crispy">
+  <div class="cat-head">
+    <div class="eyebrow" style="margin:0">Category 01</div>
+    <span class="tag">CRISPY</span>
+  </div>
+  <h2>クリスピー捏捏（脆皮）</h2>
+  <p class="lead">表面に薄いワックス層をまとわせ、押した瞬間に「パリッ」と割れるタイプです。割れたあとはゆっくり戻る二段階の手ざわりで、動画映えするため海外ECで伸びています。割れ方は厚みで調整でき、2.0〜2.5mmが標準です。</p>
+
+  <div class="grid">
+    <div class="card"><div class="ph"><img src="c01.jpg" alt="クリスピーシリーズ ドーナツ・ベーグル・クリーム"></div><div class="tx"><div class="nm">クリスピーシリーズ（ドーナツ／ベーグル／クリーム）</div><div class="sp">口径 約7cm／6型セット</div></div></div>
+    <div class="card"><div class="ph"><img src="c02.jpg" alt="クリスピードーナツ 6色"></div><div class="tx"><div class="nm">クリスピードーナツ 6色</div><div class="sp">カラー・トッピング変更可</div></div></div>
+    <div class="card"><div class="ph"><img src="c03.jpg" alt="チョコがけクリスピードーナツ 12個入"></div><div class="tx"><div class="nm">チョコがけクリスピードーナツ</div><div class="sp">12個入ディスプレイBOX</div></div></div>
+    <div class="card"><div class="ph"><img src="c04.jpg" alt="CrispyBalls ドーナツ 12個入"></div><div class="tx"><div class="nm">CrispyBalls Donut</div><div class="sp">12個入／OEM包装対応</div></div></div>
+    <div class="card"><div class="ph"><img src="c05.jpg" alt="ソルトチーズ クリスピードーナツ"></div><div class="tx"><div class="nm">ソルトチーズ クリスピー</div><div class="sp">透明感のある単色タイプ</div></div></div>
+    <div class="card"><div class="ph"><img src="c06.jpg" alt="黒糖クリスピー"></div><div class="tx"><div class="nm">黒糖クリスピー（麦芽）</div><div class="sp">割れ肌が濃く出るタイプ</div></div></div>
+    <div class="card"><div class="ph"><img src="c07.jpg" alt="ポテトチップス クリスピー"></div><div class="tx"><div class="nm">ポテトチップス クリスピー</div><div class="sp">薄型・大判／手で割るタイプ</div></div></div>
+    <div class="card"><div class="ph"><img src="c08.jpg" alt="クリスピーポテトチップス 24個入"></div><div class="tx"><div class="nm">クリスピーポテトチップス</div><div class="sp">24個入／量販向け</div></div></div>
+    <div class="card"><div class="ph"><img src="c09.jpg" alt="クリスピーパン"></div><div class="tx"><div class="nm">クリスピーパン（焼き色）</div><div class="sp">焼き目グラデーション対応</div></div></div>
+    <div class="card"><div class="ph"><img src="c10.jpg" alt="クリスピー ブラインドボックス"></div><div class="tx"><div class="nm">クリスピー ブラインドBOX</div><div class="sp">詰め合わせ／随机封入</div></div></div>
+  </div>
+
+  <table class="specs">
+    <tbody>
+      <tr><th>素材</th><td>スローバウンス芯＋ワックスコーティング（TPR／PU）</td></tr>
+      <tr><th>割れ層の厚み</th><td>2.0〜2.5mm（標準）／ご指定で調整可</td></tr>
+      <tr><th>サイズ</th><td>型により異なります（約5〜9cm）</td></tr>
+      <tr><th>MOQ</th><td>100個〜（型・配色により変動）</td></tr>
+      <tr><th>納期</th><td>ご発注後30日以内に日本向け発送</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<div class="wrap"><div class="hair"></div></div>
+
+<!-- ===== スローバウンス ===== -->
+<section class="wrap" id="slow">
+  <div class="cat-head">
+    <div class="eyebrow" style="margin:0">Category 02</div>
+    <span class="tag">SLOW BOUNCE</span>
+  </div>
+  <h2>スローバウンス捏捏（慢回弹）</h2>
+  <p class="lead">押した跡がゆっくり戻る定番タイプ。素材の配合で「湿った粘り」「ふわっと軽い」「もちっと重い」を作り分けられます。バタースティックは当カテゴリで最も動く型番です。</p>
+
+  <div class="grid">
+    <div class="card"><div class="ph"><img src="s01.jpg" alt="バタースティック 4oz"></div><div class="tx"><div class="nm">バタースティック 4oz</div><div class="sp">113g／定番・最量販型番</div></div></div>
+    <div class="card"><div class="ph"><img src="s02.jpg" alt="バタースティック 14oz ジャンボ"></div><div class="tx"><div class="nm">バタースティック 14oz（ジャンボ）</div><div class="sp">400g／大判・SNS向け</div></div></div>
+    <div class="card"><div class="ph"><img src="s03.jpg" alt="くまのパンシリーズ"></div><div class="tx"><div class="nm">くまのパンシリーズ</div><div class="sp">4色／中詰め物あり</div></div></div>
+    <div class="card"><div class="ph"><img src="s04.jpg" alt="ねこトースト"></div><div class="tx"><div class="nm">ねこトースト</div><div class="sp">焼き色2種／角型</div></div></div>
+    <div class="card"><div class="ph"><img src="s05.jpg" alt="どうぶつだんご"></div><div class="tx"><div class="nm">どうぶつだんご</div><div class="sp">クリア素材／ラメ入り</div></div></div>
+    <div class="card"><div class="ph"><img src="s06.jpg" alt="プラネットボール"></div><div class="tx"><div class="nm">プラネットボール</div><div class="sp">マーブル調／Φ7cm</div></div></div>
+    <div class="card"><div class="ph"><img src="s07.jpg" alt="まるいピッグ"></div><div class="tx"><div class="nm">まるいピッグ</div><div class="sp">大判／抱き心地タイプ</div></div></div>
+    <div class="card"><div class="ph"><img src="s08.jpg" alt="こぶたのおにぎり"></div><div class="tx"><div class="nm">こぶたのおにぎり</div><div class="sp">手のひらサイズ／3色</div></div></div>
+    <div class="card"><div class="ph"><img src="s09.jpg" alt="デスクスクエア"></div><div class="tx"><div class="nm">デスクスクエア</div><div class="sp">薄型・オフィス向け</div></div></div>
+    <div class="card"><div class="ph"><img src="s10.jpg" alt="ピンクのこぶた"></div><div class="tx"><div class="nm">ピンクのこぶた</div><div class="sp">93g／約9.5cm</div></div></div>
+  </div>
+
+  <table class="specs">
+    <tbody>
+      <tr><th>素材</th><td>PUフォーム／TPR（型により異なります）</td></tr>
+      <tr><th>手感の調整</th><td>湿った粘り・軽い・重いの3タイプから選択可</td></tr>
+      <tr><th>サイズ</th><td>約6〜15cm（型により異なります）</td></tr>
+      <tr><th>MOQ</th><td>100個〜（混色可）</td></tr>
+      <tr><th>納期</th><td>ご発注後30日以内に日本向け発送</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<div class="wrap"><div class="hair"></div></div>
+
+<!-- ===== 工場 ===== -->
+<section class="wrap" id="factory">
+  <div class="eyebrow">Factory — Yiwu, Zhejiang</div>
+  <h2>義烏の工場で、こうして作られています。</h2>
+  <p class="lead">成型、組立、ワックス掛け、検品、梱包。義烏の協力工場では、これらの工程が一つの屋根の下で行われています。当社はその現場に立ち会い、日本向けの基準で最終確認を行います。</p>
+
+  <div class="factory">
+    <figure><img src="f01.jpg" alt="ワックス掛け（脆皮の仕上げ工程）"><figcaption>脆皮の仕上げ — 一本ずつ手作業でワックスを掛ける</figcaption></figure>
+    <figure><img src="f02.jpg" alt="組立ライン"><figcaption>組立ライン — 成形後のパーツを手作業で組み付ける</figcaption></figure>
+    <figure><img src="f03.jpg" alt="スクイーズ生産ライン"><figcaption>生産ライン — 成型から検品まで連続して流れる</figcaption></figure>
+    <figure><img src="f04.jpg" alt="注料・仕上げの手作業"><figcaption>注料・仕上げ — 型から外した後の最終調整</figcaption></figure>
+  </div>
+
+  <p class="note">※ 掲載写真は義烏の協力工場における生産風景の一例です。ご発注時には、生産ロットの写真・動画をあわせてご報告します。</p>
+</section>
+
+<!-- ===== お問い合わせ ===== -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="eyebrow" style="color:rgba(244,241,232,.6)">Contact</div>
+    <h2>見本のご依頼、卸のご相談。</h2>
+    <p>「この型で100個から作れるか」「この色で包装を変えられるか」。まずは条件をお聞かせください。商品一覧とFOB見積をお送りします。</p>
+    <a class="mail" href="mailto:gudllc.kyoto@outlook.com">gudllc.kyoto@outlook.com</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <span>© 2026 GUD合同会社</span>
+    <span>All products are sourced directly from factories in Yiwu, Zhejiang, China.</span>
+  </div>
+</footer>
+
+</body>
+</html>
